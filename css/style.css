@@ -1,0 +1,67 @@
+@import url(./reset.css);
+
+/*Your CSS Here */
+* {
+    margin: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #ddd9da;
+}
+ /* main,
+header,
+aside, 
+footer{
+    margin: 5px auto;
+    padding:5px;
+    border-radius: 5px; */
+}
+        
+        
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-basis: auto;
+    text-align: center;
+ }
+        
+.flex-container {
+    color: #ddd9da;
+    height: 100vh;
+    text-align: center;
+
+}
+        
+.flex-container2{
+    background-color: #26b77e;
+    padding: 10px
+}
+
+article{
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    background-color: #e5195b; 
+}
+
+
+header {
+    background-color: #9f2064;
+    height: 10vh;
+    min-height: 10vh;
+    border: 2px;
+
+}
+aside {
+    background-color: #126495;
+    height: 10vh;
+    min-height: 10vh;
+
+}
+footer {
+    background-color: #df6725;
+    height: 10vh;
+    min-height: 10vh;
+
+}
